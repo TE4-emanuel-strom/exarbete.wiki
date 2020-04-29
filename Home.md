@@ -8,7 +8,7 @@ På vilka sätt kan en SQL relationsdatabas prestera annorlunda än en NoSQL Dok
     * Ruby
 * Databaser:
     * SQLite
-    * UnQLite
+    * levelDB
 * Version controll:
     * Git med Github
 
