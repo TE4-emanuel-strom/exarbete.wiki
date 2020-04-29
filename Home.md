@@ -3,5 +3,6 @@
 ### Frågeställning:
 På vilka sätt kan en SQL relationsdatabas prestera annorlunda än en NoSQL key-word databas när man ska läsa, skriva eller radera data?
 
-### Verktyg
+### Verktyg:
 * Språk
+    * Ruby
