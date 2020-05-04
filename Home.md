@@ -22,6 +22,7 @@ Storlek har stegen:
 2. 10 000 (10k)
 3. 100 000 (1m)
 
+
 Komplexitet har stegen:
 1. En tabell (Single)
 2. Två tabeller (Double)
