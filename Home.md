@@ -28,9 +28,8 @@ Komplexitet har stegen:
 3. Tre tabeller (Tripple)
 
 
-
-| 100           | 10k           | 1M    |
-|:-------------:|:-------------:|:-----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+|           |100            |10k            |1M    |
+|:---------:|:-------------:|:----------:|:-------:|
+|**Single** |100_Single     |10k_Single  |1M_Single|
+|**Double** |100_Single     |10k_Double  |1M_Double |
+|**Tripple**|100_Tripple    |10k_Tripple |1M_Tripple|
