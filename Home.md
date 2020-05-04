@@ -34,6 +34,3 @@ Komplexitet har stegen:
 |**Single**|100_Single     |10k_Single  |1M_Single|
 |**Double**|100_Single     |10k_Double  |1M_Double|
 |**Triple**|100_Triple     |10k_Triple  |1M_Triple|
-
-
-Alla tabeller ska innehålla fem kolumner
