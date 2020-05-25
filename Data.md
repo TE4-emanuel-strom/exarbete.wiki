@@ -6,8 +6,9 @@ Den här operationen går ut på att hitta en entry baserad på en parameter som
 sample size: 10 200
 
 
-sql: 0.00015382733170214732
-nosql: 0.011792517266971602 
+sql: 0.00015382733170214732 ≈ 0.00015
+
+nosql: 0.011792517266971602 ≈ 0.01
 
 
 
@@ -15,7 +16,7 @@ nosql: 0.011792517266971602
 sample size: 3 500
 
 
-sql: 0.001122413499848335 
+sql: 0.001122413499848335 ≈
 
 nosql: 0.7127733497500157
 
