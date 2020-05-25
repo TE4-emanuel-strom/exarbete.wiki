@@ -14,3 +14,8 @@ På vilka sätt kan en SQL relationsdatabas prestera annorlunda än en NoSQL Dok
 
 
 ## Data:
+
+### Select Simple:
+Den här opperationen går ut på att hitta en entry baserad på en parameter som inte är primary key, i det här fallet user_name.
+
+#### 100
