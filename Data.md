@@ -65,7 +65,7 @@ nosql: 0.00011640006686454096 ≈ 0.0001
 
 
 
-### Joined Select
+### Select joined
 En lite mer avanserad select, "Hitta namnet på alla kaffe sorter som användare med user_id har i sin cart"
 
 #### 100:
